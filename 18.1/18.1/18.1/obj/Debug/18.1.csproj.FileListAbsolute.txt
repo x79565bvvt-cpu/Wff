@@ -1,0 +1,10 @@
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\bin\Debug\18.1.exe.config
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\bin\Debug\18.1.exe
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\bin\Debug\18.1.pdb
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\obj\Debug\18.1.csproj.AssemblyReference.cache
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\obj\Debug\BookDirectory.Form1.resources
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\obj\Debug\_18._1.Properties.Resources.resources
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\obj\Debug\18.1.csproj.GenerateResource.cache
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\obj\Debug\18.1.csproj.CoreCompileInputs.cache
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\obj\Debug\18.1.exe
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.1\18.1\18.1\obj\Debug\18.1.pdb
